@@ -1,6 +1,6 @@
 ---
 # defaults file for tfsec
-tfsec_ver: 1.28.13
+tfsec_ver: 1.28.14
 tfsec_mirror: https://github.com/aquasecurity/tfsec/releases/download
 tfsec_arch_map:
   aarch64: arm64
@@ -229,3 +229,16 @@ tfsec_checksums:
     windows-amd64: sha256:cc9ce40de85f5b94468b1d72d1a67c0f323b3bca9f7cd9011690be3dedf03d52
     # https://github.com/aquasecurity/tfsec/releases/download/v1.28.13/tfsec-windows-arm64.exe
     windows-arm64: sha256:5d23f46aab43f1b30e7bf2c003e7f01ba75407814cc3561658118e8d628787bf
+  '1.28.14':
+    # https://github.com/aquasecurity/tfsec/releases/download/v1.28.14/tfsec-darwin-amd64
+    darwin-amd64: sha256:99e5a17e6b3cff458998f252212064c3bb156a9d3fb67760d12ff26e46ea2e1a
+    # https://github.com/aquasecurity/tfsec/releases/download/v1.28.14/tfsec-darwin-arm64
+    darwin-arm64: sha256:0dd7148fea0d42447e90863e1a0f9e69a4147ed0c9df36621535ca0326b09daf
+    # https://github.com/aquasecurity/tfsec/releases/download/v1.28.14/tfsec-linux-amd64
+    linux-amd64: sha256:a32d0799bbefababaa4fcd814da9f4d251cd932789590b99d1d5fcb89ace6f68
+    # https://github.com/aquasecurity/tfsec/releases/download/v1.28.14/tfsec-linux-arm64
+    linux-arm64: sha256:7b872b0e8f398abebc21ab78f6c0535029ff649f0d18f0f3454a01bece3006a2
+    # https://github.com/aquasecurity/tfsec/releases/download/v1.28.14/tfsec-windows-amd64.exe
+    windows-amd64: sha256:c177de9da7f75965fdd7b7785ad7d668dfec36b28e6f6b5d62c84a4dfa6374b5
+    # https://github.com/aquasecurity/tfsec/releases/download/v1.28.14/tfsec-windows-arm64.exe
+    windows-arm64: sha256:ee7ae02f49ef23e60ce15d557fb476deeb1f130c50608c43396bf9aa2ce6132b
